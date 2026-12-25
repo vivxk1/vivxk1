@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" width="1000" height="780" role="img" aria-label="Vivek's pixel-art GitHub quest board">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#0b0f14"/>
+      <rect x="0" y="0" width="2" height="2" fill="#161d26"/>
+    </pattern>
+    <style>
+      .pix { font-family: 'Courier New', Courier, monospace; font-weight: 900; letter-spacing: 1px; }
+      .title { font-size: 28px; }
+      .sub { font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+      .card-title { font-size: 19px; }
+      .quest { font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+      .desc { font-size: 12px; font-weight: 700; letter-spacing: 0; }
+      .btn { font-size: 12px; font-weight: 900; letter-spacing: 2px; }
+      .badge { font-size: 10px; font-weight: 900; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="780" fill="url(#grid)"/>
+
+  <!-- Header banner -->
+  <rect x="40" y="28" width="920" height="92" fill="#05080b"/>
+  <rect x="34" y="22" width="920" height="92" fill="#c92a2a" stroke="#05080b" stroke-width="4"/>
+  <rect x="46" y="34" width="896" height="8" fill="#e85959"/>
+  <rect x="46" y="100" width="896" height="6" fill="#8b1a1a"/>
+  <text x="500" y="70" text-anchor="middle" fill="#fff5e6" class="pix title">VIVEK'S QUEST BOARD</text>
+  <text x="500" y="96" text-anchor="middle" fill="#ffe0d6" class="pix sub">SOLO BUILDER  •  FLUTTER + SUPABASE  •  AGENTIC AI</text>
+
+  <!-- Card 1: RoamFlock -->
+  <g transform="translate(40,150)">
+    <rect x="8" y="8" width="444" height="232" fill="#05080b"/>
+    <rect x="0" y="0" width="444" height="232" fill="#1b9e77" stroke="#05080b" stroke-width="4"/>
+    <rect x="0" y="0" width="444" height="10" fill="#58d6ad"/>
+    <rect x="18" y="26" width="80" height="80" fill="#05080b"/>
+    <!-- pixel bird / flock icon -->
+    <g fill="#ffd43b">
+      <rect x="34" y="42" width="12" height="12"/><rect x="46" y="30" width="12" height="12"/>
+      <rect x="58" y="42" width="12" height="12"/><rect x="70" y="54" width="12" height="12"/>
+      <rect x="46" y="54" width="24" height="12"/><rect x="34" y="66" width="12" height="12"/>
+      <rect x="58" y="78" width="12" height="12"/><rect x="30" y="54" width="6" height="6" fill="#ff6b6b"/>
+    </g>
+    <text x="114" y="52" fill="#05261d" class="pix card-title">ROAMFLOCK</text>
+    <text x="114" y="76" fill="#062f24" class="pix quest">MAIN QUEST</text>
+    <text x="18" y="136" fill="#04231a" class="pix desc">Discover trips, meet the group,</text>
+    <text x="18" y="156" fill="#04231a" class="pix desc">commit when you are ready to go.</text>
+    <text x="18" y="176" fill="#04231a" class="pix desc">41 tests  •  20+ SQL migrations</text>
+    <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
+    <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; VIEW REPO</text>
+  </g>
+
+  <!-- Card 2: PolarSphere 360 -->
+  <g transform="translate(516,150)">
+    <rect x="8" y="8" width="444" height="232" fill="#05080b"/>
+    <rect x="0" y="0" width="444" height="232" fill="#4dabf7" stroke="#05080b" stroke-width="4"/>
+    <rect x="0" y="0" width="444" height="10" fill="#a5d8ff"/>
+    <rect x="18" y="26" width="80" height="80" fill="#05080b"/>
+    <!-- pixel snowflake / iceberg -->
+    <g fill="#d0ebff">
+      <rect x="54" y="34" width="8" height="64"/><rect x="30" y="58" width="64" height="8"/>
+      <rect x="38" y="42" width="8" height="8"/><rect x="70" y="42" width="8" height="8"/>
+      <rect x="38" y="82" width="8" height="8"/><rect x="70" y="82" width="8" height="8"/>
+      <rect x="51" y="51" width="14" height="14" fill="#4dabf7"/>
+    </g>
+    <text x="114" y="52" fill="#062445" class="pix card-title">POLARSPHERE 360</text>
+    <text x="114" y="76" fill="#0b3a6b" class="pix quest">BOSS QUEST  •  SIH 2026</text>
+    <text x="18" y="136" fill="#062445" class="pix desc">India's polar science, open to</text>
+    <text x="18" y="156" fill="#062445" class="pix desc">explore. Hybrid RAG + citations.</text>
+    <text x="18" y="176" fill="#062445" class="pix desc">FastAPI  •  pgvector  •  Next.js</text>
+    <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
+    <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; VIEW REPO</text>
+  </g>
+
+  <!-- Card 3: Agentic Trip Assistant -->
+  <g transform="translate(40,414)">
+    <rect x="8" y="8" width="444" height="232" fill="#05080b"/>
+    <rect x="0" y="0" width="444" height="232" fill="#e67700" stroke="#05080b" stroke-width="4"/>
+    <rect x="0" y="0" width="444" height="10" fill="#ffc078"/>
+    <rect x="18" y="26" width="80" height="80" fill="#05080b"/>
+    <!-- pixel robot -->
+    <g fill="#fff3bf">
+      <rect x="34" y="38" width="48" height="40"/><rect x="46" y="30" width="24" height="8"/>
+      <rect x="54" y="22" width="8" height="8"/><rect x="42" y="52" width="10" height="10" fill="#05080b"/>
+      <rect x="64" y="52" width="10" height="10" fill="#05080b"/>
+      <rect x="46" y="70" width="24" height="6" fill="#05080b"/><rect x="52" y="86" width="12" height="8"/>
+    </g>
+    <text x="114" y="52" fill="#331d00" class="pix card-title">TRIP AGENT</text>
+    <text x="114" y="76" fill="#4a2b00" class="pix quest">SIDE QUEST  •  IN PROGRESS</text>
+    <text x="18" y="136" fill="#331d00" class="pix desc">Tool-calling assistant over</text>
+    <text x="18" y="156" fill="#331d00" class="pix desc">RoamFlock's own Supabase RPCs.</text>
+    <text x="18" y="176" fill="#331d00" class="pix desc">Tool use  •  guardrails  •  evals</text>
+    <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
+    <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; READ THE PLAN</text>
+  </g>
+
+  <!-- Card 4: Next Quest -->
+  <g transform="translate(516,414)">
+    <rect x="8" y="8" width="444" height="232" fill="#05080b"/>
+    <rect x="0" y="0" width="444" height="232" fill="#9775fa" stroke="#05080b" stroke-width="4"/>
+    <rect x="0" y="0" width="444" height="10" fill="#d0bfff"/>
+    <rect x="18" y="26" width="80" height="80" fill="#05080b"/>
+    <!-- pixel flag / sword -->
+    <g fill="#ffe066">
+      <rect x="46" y="34" width="8" height="64"/><rect x="54" y="34" width="28" height="8"/>
+      <rect x="54" y="42" width="20" height="8"/><rect x="54" y="50" width="28" height="8"/>
+      <rect x="38" y="86" width="24" height="8"/>
+    </g>
+    <text x="114" y="52" fill="#26114a" class="pix card-title">NEXT QUEST</text>
+    <text x="114" y="76" fill="#3b1d70" class="pix quest">BONUS QUEST  •  UNLOCKED</text>
+    <text x="18" y="136" fill="#26114a" class="pix desc">Publish the web app, verify</text>
+    <text x="18" y="156" fill="#26114a" class="pix desc">two accounts, ship to real</text>
+    <text x="18" y="176" fill="#26114a" class="pix desc">travellers.</text>
+    <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
+    <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; FOLLOW THE JOURNEY</text>
+  </g>
+
+  <!-- Achievements strip -->
+  <text x="500" y="690" text-anchor="middle" fill="#adb5bd" class="pix sub">ACHIEVEMENTS UNLOCKED</text>
+  <g transform="translate(0,8)">
+    <g transform="translate(150,710)">
+      <rect x="0" y="0" width="160" height="42" fill="#05080b"/>
+      <rect x="-4" y="-4" width="160" height="42" fill="#ffd43b" stroke="#05080b" stroke-width="3"/>
+      <text x="76" y="22" text-anchor="middle" fill="#05080b" class="pix badge">SIH 2026</text>
+    </g>
+    <g transform="translate(350,710)">
+      <rect x="-4" y="-4" width="160" height="42" fill="#69db7c" stroke="#05080b" stroke-width="3"/>
+      <text x="76" y="22" text-anchor="middle" fill="#05080b" class="pix badge">41 TESTS</text>
+    </g>
+    <g transform="translate(550,710)">
+      <rect x="-4" y="-4" width="160" height="42" fill="#74c0fc" stroke="#05080b" stroke-width="3"/>
+      <text x="76" y="22" text-anchor="middle" fill="#05080b" class="pix badge">RLS + RPCs</text>
+    </g>
+    <g transform="translate(750,710)">
+      <rect x="-4" y="-4" width="160" height="42" fill="#ffa8a8" stroke="#05080b" stroke-width="3"/>
+      <text x="76" y="22" text-anchor="middle" fill="#05080b" class="pix badge">SOLO DEV</text>
+    </g>
+  </g>
+</svg>
