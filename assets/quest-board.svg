@@ -43,7 +43,7 @@
     <text x="114" y="76" fill="#062f24" class="pix quest">MAIN QUEST</text>
     <text x="18" y="136" fill="#04231a" class="pix desc">Discover trips, meet the group,</text>
     <text x="18" y="156" fill="#04231a" class="pix desc">commit when you are ready to go.</text>
-    <text x="18" y="176" fill="#04231a" class="pix desc">41 tests  •  20+ SQL migrations</text>
+    <text x="18" y="176" fill="#04231a" class="pix desc">60 tests  •  24 SQL migrations</text>
     <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
     <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; VIEW REPO</text>
   </g>
@@ -84,12 +84,12 @@
       <rect x="46" y="70" width="24" height="6" fill="#05080b"/><rect x="52" y="86" width="12" height="8"/>
     </g>
     <text x="114" y="52" fill="#331d00" class="pix card-title">TRIP AGENT</text>
-    <text x="114" y="76" fill="#4a2b00" class="pix quest">SIDE QUEST  •  IN PROGRESS</text>
+    <text x="114" y="76" fill="#4a2b00" class="pix quest">SIDE QUEST  •  M2 SHIPPED</text>
     <text x="18" y="136" fill="#331d00" class="pix desc">Tool-calling assistant over</text>
     <text x="18" y="156" fill="#331d00" class="pix desc">RoamFlock's own Supabase RPCs.</text>
-    <text x="18" y="176" fill="#331d00" class="pix desc">Tool use  •  guardrails  •  evals</text>
+    <text x="18" y="176" fill="#331d00" class="pix desc">SQLite state  •  guardrails  •  traces</text>
     <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
-    <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; READ THE PLAN</text>
+    <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; VIEW REPO</text>
   </g>
 
   <!-- Card 4: Next Quest -->
@@ -106,9 +106,9 @@
     </g>
     <text x="114" y="52" fill="#26114a" class="pix card-title">NEXT QUEST</text>
     <text x="114" y="76" fill="#3b1d70" class="pix quest">BONUS QUEST  •  UNLOCKED</text>
-    <text x="18" y="136" fill="#26114a" class="pix desc">Build a guarded trip agent</text>
-    <text x="18" y="156" fill="#26114a" class="pix desc">on RoamFlock's RPCs, then</text>
-    <text x="18" y="176" fill="#26114a" class="pix desc">ship to real travellers.</text>
+    <text x="18" y="136" fill="#26114a" class="pix desc">Guarded live writes with</text>
+    <text x="18" y="156" fill="#26114a" class="pix desc">user JWT, 10-case evals,</text>
+    <text x="18" y="176" fill="#26114a" class="pix desc">then a real-organiser run.</text>
     <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
     <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; FOLLOW THE JOURNEY</text>
   </g>
@@ -123,7 +123,7 @@
     </g>
     <g transform="translate(350,710)">
       <rect x="-4" y="-4" width="160" height="42" fill="#69db7c" stroke="#05080b" stroke-width="3"/>
-      <text x="76" y="22" text-anchor="middle" fill="#05080b" class="pix badge">41 TESTS</text>
+      <text x="76" y="22" text-anchor="middle" fill="#05080b" class="pix badge">60 TESTS</text>
     </g>
     <g transform="translate(550,710)">
       <rect x="-4" y="-4" width="160" height="42" fill="#74c0fc" stroke="#05080b" stroke-width="3"/>

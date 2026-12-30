@@ -12,10 +12,10 @@ I'm Vivek, a solo developer building **RoamFlock** — commitment-first group tr
 
 | Quest | Type | Description | Link |
 | --- | --- | --- | --- |
-| **RoamFlock** | Main quest · shipped | Discover trips, meet the group, commit when ready. Flutter + Supabase, 41 tests, 20+ SQL migrations. | [Repo](https://github.com/vivxk1/roamflock) · [Live demo](https://wbapp-ukwzxxxmfny1jbhny8wt2b.app.workbuddy.cc/?sharecode=I3QS744Q3S) |
+| **RoamFlock** | Main quest · shipped | Discover trips, meet the group, commit when ready. Flutter + Supabase, 60 tests, 24 SQL migrations, group polls, host controls. | [Repo](https://github.com/vivxk1/roamflock) · [Live demo](https://wbapp-ukwzxxxmfny1jbhny8wt2b.app.workbuddy.cc/?sharecode=I3QS744Q3S) |
 | **PolarSphere 360** | Boss quest · SIH 2026 | India's polar science open to explore. Hybrid pgvector + full-text RAG with citations, offline-capable local LLM. | [API](https://github.com/vivxk1/polarsphere-360-api) · [Web](https://github.com/vivxk1/polarsphere-web) |
-| **Trip Agent** | Side quest · in progress | Tool-calling trip-planning assistant over RoamFlock's own Supabase RPCs, with guardrails and an eval harness. | Design in progress |
-| **Next quest** | Bonus quest | Build a guarded trip agent on RoamFlock's RPCs, then run a real-organizer walkthrough. | Coming soon |
+| **Trip Agent** | Side quest · M2 shipped | Guardrail-first tool-calling assistant over RoamFlock's own Supabase RPCs: SQLite sessions, tool traces, human approval gate. | [Repo](https://github.com/vivxk1/roamflock-agent) · [Plan](https://github.com/vivxk1/roamflock-agent/blob/main/PLAN.md) |
+| **Next quest** | Bonus quest | Guarded live writes using the end user's JWT, eval harness, then a real-organizer walkthrough. | Coming soon |
 
 ## Currently grinding
 
