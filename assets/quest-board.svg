@@ -84,10 +84,10 @@
       <rect x="46" y="70" width="24" height="6" fill="#05080b"/><rect x="52" y="86" width="12" height="8"/>
     </g>
     <text x="114" y="52" fill="#331d00" class="pix card-title">TRIP AGENT</text>
-    <text x="114" y="76" fill="#4a2b00" class="pix quest">SIDE QUEST  •  M3 SHIPPED</text>
+    <text x="114" y="76" fill="#4a2b00" class="pix quest">SIDE QUEST  •  SHIPPED</text>
     <text x="18" y="136" fill="#331d00" class="pix desc">Tool-calling assistant over</text>
     <text x="18" y="156" fill="#331d00" class="pix desc">RoamFlock's own Supabase RPCs.</text>
-    <text x="18" y="176" fill="#331d00" class="pix desc">User JWT  •  approval gate  •  traces</text>
+    <text x="18" y="176" fill="#331d00" class="pix desc">User JWT  •  approval gate  •  10/10 evals</text>
     <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
     <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; VIEW REPO</text>
   </g>
@@ -106,9 +106,9 @@
     </g>
     <text x="114" y="52" fill="#26114a" class="pix card-title">NEXT QUEST</text>
     <text x="114" y="76" fill="#3b1d70" class="pix quest">BONUS QUEST  •  UNLOCKED</text>
-    <text x="18" y="136" fill="#26114a" class="pix desc">10-case eval harness,</text>
-    <text x="18" y="156" fill="#26114a" class="pix desc">then a real-organiser</text>
-    <text x="18" y="176" fill="#26114a" class="pix desc">walkthrough of RoamFlock.</text>
+    <text x="18" y="136" fill="#26114a" class="pix desc">Real-organiser walkthrough</text>
+    <text x="18" y="156" fill="#26114a" class="pix desc">of RoamFlock, then the</text>
+    <text x="18" y="176" fill="#26114a" class="pix desc">remaining Figma gaps.</text>
     <rect x="18" y="190" width="408" height="30" fill="#f8f9f4" stroke="#05080b" stroke-width="3"/>
     <text x="222" y="210" text-anchor="middle" fill="#05080b" class="pix btn">&gt; FOLLOW THE JOURNEY</text>
   </g>

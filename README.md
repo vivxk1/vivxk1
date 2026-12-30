@@ -14,8 +14,8 @@ I'm Vivek, a solo developer building **RoamFlock** — commitment-first group tr
 | --- | --- | --- | --- |
 | **RoamFlock** | Main quest · shipped | Discover trips, meet the group, commit when ready. Flutter + Supabase, 60 tests, 24 SQL migrations, group polls, host controls. | [Repo](https://github.com/vivxk1/roamflock) · [Live demo](https://wbapp-ukwzxxxmfny1jbhny8wt2b.app.workbuddy.cc/?sharecode=I3QS744Q3S) |
 | **PolarSphere 360** | Boss quest · SIH 2026 | India's polar science open to explore. Hybrid pgvector + full-text RAG with citations, offline-capable local LLM. | [API](https://github.com/vivxk1/polarsphere-360-api) · [Web](https://github.com/vivxk1/polarsphere-web) |
-| **Trip Agent** | Side quest · M3 shipped | Guardrail-first tool-calling assistant over RoamFlock's own Supabase RPCs: SQLite sessions, tool traces, user-JWT writes with one-time approval tokens. | [Repo](https://github.com/vivxk1/roamflock-agent) · [Plan](https://github.com/vivxk1/roamflock-agent/blob/main/PLAN.md) |
-| **Next quest** | Bonus quest | 10-case evaluation harness, then a real-organizer walkthrough of RoamFlock. | Coming soon |
+| **Trip Agent** | Side quest · shipped | Guardrail-first tool-calling assistant over RoamFlock's own Supabase RPCs: SQLite sessions, user-JWT writes with one-time approval tokens, 10-case eval harness (10/10). | [Repo](https://github.com/vivxk1/roamflock-agent) · [Architecture](https://github.com/vivxk1/roamflock-agent/blob/main/ARCHITECTURE.md) |
+| **Next quest** | Bonus quest | Real-organizer walkthrough of RoamFlock, then polish the remaining Figma gaps. | Coming soon |
 
 ## Currently grinding
 
